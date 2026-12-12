@@ -1,0 +1,445 @@
+* {
+    box-sizing: border-box;
+    font-family: Plus+Jakarta+Sans;
+}
+
+body {
+    background-color: #FAF6F2;
+}
+
+:root {
+    main-color: #fdedef;
+}
+
+
+ul {
+    list-style: none;
+}
+
+
+button {
+    border-radius: 500px;
+    cursor: pointer;
+    font-family: cursive;
+    margin-right: 90px;
+}
+
+
+.Subtitle {
+    font-size: 16px;
+    font-family: 'Inter', sans-serif;
+    letter-spacing: 1px;
+    color: brown;
+}
+
+/*navBar*/
+
+.navBar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navBar a {
+    text-decoration: none;
+    color: #2B1B17;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.navBar_image {
+    width: 60px;
+    object-fit: contain
+}
+
+.Sweet_ice_cream_image {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navBar_list {
+    display: flex;
+    list-style: none;
+    gap: 60px;
+    width: 800px;
+}
+
+/*hero section*/
+
+.heroSection {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background-image: url(./ice_cream_images/hero_section.jpg);
+    background-size: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.hero_content {
+    margin-left: 50px;
+    font-size: 20px;
+}
+
+.hero_text {
+    width: 350px;
+    padding-top: 100px
+}
+
+.much {
+    line-height: 25px;
+    height: 170px;
+    width: 350px;
+}
+
+.reality {
+    margin-top: 20px;
+}
+
+/*our story*/
+.Our_story_image {
+    width: 600px;
+    border-radius: 40px
+}
+
+.story_text {
+    width: 600px;
+    margin-left: 100px;
+    margin-top: 100px;
+}
+
+.features-container {
+    display: flex;
+    margin-left: 100px;
+    justify-content: space-around;
+    margin-top: 60px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-family: sans-serif;
+}
+
+.feature-badge {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #fdedef;
+    border: 1px solid #f5cfd4;
+    border-radius: 8px;
+    padding: 8px 16px;
+    color: #222222;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.Our_story_sectioon {
+    display: flex;
+    padding: 35px;
+    margin: 30px;
+}
+
+
+/*Our flavour*/
+
+.flavour_text {
+    text-align: center;
+    font-size: x-large;
+    padding: 5px;
+}
+
+.our-flavour .lists {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin: 50px;
+    gap: 20px;
+    border-radius: 30px;
+}
+
+.our-flavour .list img {
+    width: 100%;
+    display: flex;
+    object-fit: contain;
+    border-start-start-radius: inherit;
+    border-start-end-radius: inherit;
+}
+
+.our-flavour .list {
+    position: relative;
+    width: 400px;
+    height: 550px;
+    background-color: #FFFFFF;
+    border-radius: 30px;
+    border: 3px solid #ECE6E1;
+
+}
+
+.our-flavour .list ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10PX;
+}
+
+.flavour_name {
+    text-align: left;
+    font-size: x-large;
+    font-family: 'Playfair Display', serif;
+    margin-left: 10px;
+    position: relative;
+    padding-bottom: 12px;
+    margin-bottom: 16px;
+}
+
+.flavour_name::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 370px;
+    height: 2px;
+    background-color: var(--text-eyebrow, #B57875);
+    border-radius: 2px;
+}
+
+.our-flavour li {
+    font-size: 18px;
+    font-weight: 700;
+
+    font-family: 'Playfair Display', serif;
+}
+
+.our-flavour li span {
+    font-weight: 100;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+
+
+/* ingredients */
+.ingredients_text{
+     text-align: center;
+     font-size: x-large;
+     padding: 5px;
+}
+
+.ingredients_lists{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+}
+
+.ingredients_list{
+    width: 400px;
+    height: 410px;
+    background-color: #FFFFFF;
+    border-radius: 30px;
+    border: 3px solid #ECE6E1;
+}
+.ingredients_list img{
+    width: 70%;
+    display: flex;
+    object-fit: contain;
+    margin: auto;
+    height: 50%
+}
+.ingredient_name{
+    text-align: center;
+    font-size: xx-large;
+    font-family: 'Playfair Display', serif;
+    font-size-adjust: ch-width 0.5;
+    margin: 0%;
+    color: brown;
+
+}
+.ingredient_desc{
+    text-align: center;
+    font-size: medium;
+    display: block;
+    width: 200px;
+    margin: auto;
+    margin-top: revert;
+}
+.ingredient_tag{
+    background-color: #f7efe8;
+    display: block;
+    width: fit-content;
+    padding: 8px 18px;
+    border-radius: inherit;
+    margin: auto;
+    margin-top: 15px;
+}
+
+
+/* footer */
+
+.visit-section {
+  background: linear-gradient(180deg, #fcf4f2 0%, #f5e6e3 100%);
+  color: #362218;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  padding: 40px 20px 30px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* الخطوط الفاصلة في الأعلى */
+.top-divider {
+  margin-bottom: 50px;
+}
+
+.line-thin {
+  height: 1px;
+  background-color: #e8cfcc;
+  margin-bottom: 4px;
+}
+
+.line-thick {
+  height: 4px;
+  background-color: #ebd3d0;
+}
+
+/* الهيدر والعنوان */
+.visit-header {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.ornament-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 12px;
+}
+
+.swirl-left,
+.swirl-right {
+  color: #d6b8b4;
+  font-size: 24px;
+  font-family: 'Playfair Display', serif;
+}
+
+.header-badge-img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+
+.main-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 42px;
+  font-weight: 700;
+  color: #362218;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 15px;
+  color: #5c463c;
+}
+
+/* شبكة الأعمدة الثلاثة */
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  margin-bottom: 70px;
+}
+
+.col-tag {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #6b5348;
+  margin-bottom: 8px;
+}
+
+.col-tag i {
+  color: #8c6d62;
+  font-size: 14px;
+}
+
+.col-heading {
+  font-size: 18px;
+  font-weight: 600;
+  color: #362218;
+  margin-bottom: 10px;
+}
+
+.col-text {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #5c463c;
+}
+
+/* أيقونات السوشيال ميديا */
+.social-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.social-row a {
+  color: #8c5e58;
+  font-size: 16px;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.social-row a:hover {
+  opacity: 0.7;
+}
+
+.handle {
+  font-size: 14px;
+  color: #5c463c;
+}
+
+.email-link {
+  color: #5c463c;
+  text-decoration: none;
+}
+
+.email-link:hover {
+  text-decoration: underline;
+}
+
+/* الفوتر السفلي */
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 25px;
+  border-top: 1px solid rgba(214, 184, 180, 0.4);
+  font-size: 12px;
+  color: #7d655b;
+}
+
+/* التجاوب مع شاشات الموبايل */
+@media (max-width: 768px) {
+  .info-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    text-align: center;
+  }
+
+  .col-tag,
+  .social-row {
+    justify-content: center;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+}
